@@ -1,3 +1,7 @@
+.modalFooter {
+  composes: modalFooter from 'Components/Modal/ModalFooter.module.css';
+}
+
 .additionalInfo {
   flex-grow: 1;
   color: #777;
@@ -15,4 +19,15 @@
 
 .stepState {
   margin-right: 8px;
+}
+
+@media (--breakpointSmall) {
+  .modalFooter {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .additionalInfo {
+    flex-basis: 100%;
+  }
 }
