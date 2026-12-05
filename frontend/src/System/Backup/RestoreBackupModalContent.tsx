@@ -179,7 +179,7 @@ function RestoreBackupModalContent({
         </div>
       </ModalBody>
 
-      <ModalFooter>
+      <ModalFooter className={styles.modalFooter}>
         <div className={styles.additionalInfo}>
           {translate('RestartReloadNote')}
         </div>
